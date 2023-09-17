@@ -1,10 +1,8 @@
-# Hexenhammer Dev Diary
-
-## Setup (10/08/2023)
-
 The first thing implemented is a little setup tool to add units to a battlefield. I didn't write this to be part of the game but more as a tool to help me quickly create layouts to test different rules without having to code everything up by hand. 
 
 With the benefit of hindsight, turns out it was a very good decision.
+
+---
 
 One of the advantages of a pure HTML server based engine for hexenhammer is that it's quite easy to generate screenshots, simply print the webpage.
 
