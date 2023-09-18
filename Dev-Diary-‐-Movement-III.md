@@ -13,3 +13,5 @@ One complication I haven't implemented is that enemies within 3 hexes of your un
 ![003](https://drive.google.com/u/0/uc?id=1Unfzp2WRiXtjFNi2qzFFwGnLKq6WLnh5&export=download)
 
 That's probably next
+
+[Movement - IV](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Movement-IV)
