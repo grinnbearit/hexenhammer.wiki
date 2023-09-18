@@ -5,5 +5,6 @@
   * **[Movement - II](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Movement-%E2%80%90-II)**
   * **[Movement - III](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Movement-III)**
   * **[Movement - IV](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Movement-IV)**
+  * **[Charge - I](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-I)**
 
 
