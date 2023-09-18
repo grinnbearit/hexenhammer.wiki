@@ -45,3 +45,5 @@ Just like in the failure case, even if the unit now chooses to do something else
 With movement implemented, it's time to do something a bit more exciting, Charge! 😁
 
 Interestingly, charging happens before the movement step. Moving in your turn sets up charges in your next, and your opponent gets to respond by trying to move out of potential charges in their turn.
+
+[Charge - I](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-I)
