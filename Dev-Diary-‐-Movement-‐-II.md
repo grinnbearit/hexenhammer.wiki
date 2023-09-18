@@ -3,7 +3,8 @@ Brand new functionality needs a brand new stat, in this case M(ove). `M` or `Mov
 In Warhammer, it's the number of inches a unit can move on the table.
 
 In Hexenhammer, you transform it into a number of Hexes a unit can move by dividing by 3 and rounding. 
-i.e. Move 4 => 1 hex, Move 5 => 2 hexes.
+* Move 4 => 4/3 => 1 hex 
+* Move 5 => 5/3 => 2 hexes.
 
 The standard Move for most infantry units is 4, an un-armoured horse usually goes up to 8.
 
