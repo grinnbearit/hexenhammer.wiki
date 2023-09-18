@@ -82,3 +82,5 @@ Since this is not implemented, the `Charge!` option is disabled but it does show
 And that brings me to the end of another interesting (I hope) hexenhammer dev diary 😊
 
 Next time I'll probably showcase Panic! and the different ways it comes about
+
+[Charge - III](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-III)
