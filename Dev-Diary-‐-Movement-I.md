@@ -33,3 +33,5 @@ You can now select R2 and choose to either skip movement or reform.
 ![005](https://drive.google.com/u/0/uc?id=1l3TduzdyKGJoX1CvJxPJa3ARkztfD2Hs&export=download)
 
 Next step, implement actual movement 😄
+
+[Movement - II](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Movement-%E2%80%90-II)
