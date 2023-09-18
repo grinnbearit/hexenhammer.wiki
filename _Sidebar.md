@@ -2,4 +2,6 @@
 * **Dev Diary**
   * **[Setup](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Setup)**
   * **[Movement - I](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Movement-I)**
+  * **[Movement - II](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Movement-%E2%80%90-II)**
+
 
