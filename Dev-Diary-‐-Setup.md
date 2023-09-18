@@ -35,3 +35,5 @@ Removing a unit brings you back to the `select hex` screen
 ![007](https://drive.google.com/u/0/uc?id=1tWGwiFzL774WfaUvkcQLAjwBSMO-ON4Q&export=download)
 
 And that's the Setup Dev Diary, next I click that `To Movement` button.
+
+[Movement - I](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Movement-I)
