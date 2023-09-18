@@ -41,3 +41,5 @@ Unlike the other breadcrumb hexes, the one right before the final step does not 
 And that's forward movement 😊
 
 Next I'm going to implement 'Reposition' where a unit shuffles at half speed sideways or backwards without changing its facing.
+
+[Movement - III](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Movement-III)
