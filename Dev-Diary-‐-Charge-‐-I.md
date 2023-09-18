@@ -23,3 +23,5 @@ I have gone for efficient algorithms in almost all cases, the [cubic coordinate 
 However I couldn't find an efficient algorithm for line of sight. The best I could get (from the same blog linked above) was to interpolate geometrically between the start and end and test visibility for each intervening hex.
 
 While I did implement an efficient algorithm for the "potential" field of view (all hexes in the forward face of the unit) I've had to use this interpolation technique for every hex in that cone. There isn't a simple "flood" algorithm like the one I used for movement.
+
+[Charge - II](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-II)
