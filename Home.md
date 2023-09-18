@@ -31,3 +31,4 @@ The idea here is to document my development process, a dev diary of sorts. This 
 I'll link the posts below as I write them, the first few will be transcribed versions of what I've already shared but eventually you should see the evolution of the game (engine?) over time.
 
 
+[Dev Diary - Setup](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Setup)
