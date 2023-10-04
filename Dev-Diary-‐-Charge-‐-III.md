@@ -57,3 +57,5 @@ What actually happens is that a unit that takes more than a certain amount of da
 Even worse, if a unit of sufficient size is destroyed, it causes all nearby allied units to take panic tests as well.
 
 This is what I'll be working on next 😁
+
+[Flee - I](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Flee!-%E2%80%90-I)
