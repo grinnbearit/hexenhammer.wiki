@@ -43,3 +43,5 @@ The unit is now fleeing and will keep fleeing every turn until it passes a `rall
 That's all for now, next time I'll cover interesting flee situations, fleeing into an enemy? your allies? impassable terrain? off the board?
 
 Lots to do 😄
+
+[Flee - II](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Flee-%E2%80%90-II)
