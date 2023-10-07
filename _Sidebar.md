@@ -9,6 +9,6 @@
   * **[Charge - II](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-II)**
   * **[Charge - III](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-III)**
   * **[Flee - I](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Flee!-%E2%80%90-I)**
-  * **[Flee - II](https://github.com/grinnbearit/hexenhammer/wiki/Flee-%E2%80%90-II)**
+  * **[Flee - II](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Flee-%E2%80%90-II)**
 
 
