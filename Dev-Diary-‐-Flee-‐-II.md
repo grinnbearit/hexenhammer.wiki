@@ -49,3 +49,5 @@ For all intents and purposes the unit is treated as destroyed, with the last hex
 <img src="https://drive.google.com/u/0/uc?id=16zLyM6QGSL-LYMC8l7v1nvICOe5EVg12&export=download" alt="010" width="500">
 
 Next, I implement allied units panicking when you flee through them, and hopefully have an example of a panic cascade 😁
+
+[Flee - III](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Flee-III)
