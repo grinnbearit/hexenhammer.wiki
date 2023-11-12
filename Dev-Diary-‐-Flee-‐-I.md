@@ -1,3 +1,11 @@
+**Update**: My original interpretation of `dangerous terrain`, that it triggers every time a model moves, was incorrect. In actuality it triggers only when a model marches, charges, flees, overruns or pursues into or through an area of dangerous terrain. 
+
+I've now changed the logic to take this into account with the additional relaxation of it not triggering when wheeling in place.
+
+However, I'm keeping this post since it more or less works the same way.
+
+**[/Update]**
+
 Here's the setup, a unit standing on dangerous terrain wants to move.
 
 <img src="https://drive.google.com/u/0/uc?id=1L_jVfTqfUqtuXL32MWqBuxDdFJGqRtDa&export=download" alt="001" width="500">
