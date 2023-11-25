@@ -60,3 +60,5 @@ However a unit can only make an actual flee roll once a phase so BU2 will stay w
 But what happens to a charge if all it's targets either flee (or are destroyed for some other reason), in this case the unit can try to pass a leadership test that allows it a redirect, attempting to charge another viable target.
 
 More on this next time 😊
+
+[Inspect](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Inspect)
