@@ -12,5 +12,6 @@
   * **[Flee - II](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Flee-%E2%80%90-II)**
   * **[Flee - III](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Flee-III)**
   * **[Charge - IV](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-IV)**
+  * **[Inspect](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Inspect)**
 
 
