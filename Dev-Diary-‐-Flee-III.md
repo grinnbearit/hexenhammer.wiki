@@ -106,3 +106,5 @@ The Dice Gods smiled upon them today.
 <img src="https://drive.google.com/u/0/uc?id=1ApHVqQWMj0qKavDYQ9nXrjYIBVzZ_4Tu&export=download" alt="017" width="500">
 
 Now that the flee mechanic is implemented, along with the event system, I can finally continue with charge and charge reactions.
+
+[Charge - IV](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-IV)
