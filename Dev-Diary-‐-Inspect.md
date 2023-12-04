@@ -18,3 +18,5 @@ This list ignores state that matters during a specific phase, like testing leade
 <img src="https://drive.google.com/u/0/uc?id=16UNgPjkCVl4YK8D-MnG0FEr4HBXVPjT9&export=download" width=500, alt="002"/>
 
 Now you can always see the current state for any unit on the board which will hopefully help you be a better general 😉
+
+[Charge - V](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-V)
