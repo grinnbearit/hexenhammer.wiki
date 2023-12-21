@@ -33,3 +33,5 @@ But, in this situation RU1 would be allowed to charge any of the units it had de
 Next, I'll be implementing the final step in the charge process, actually moving the chargers. 😄
 
 Which like most things in Hexenhammer, may not go the way you expect. 😉
+
+[Charge - VI](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-VI)
