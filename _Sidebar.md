@@ -14,5 +14,6 @@
   * **[Charge - IV](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-IV)**
   * **[Inspect](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Inspect)**
   * **[Charge - V](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-V)**
+  * **[Charge - VI](https://github.com/grinnbearit/hexenhammer/wiki/Dev-Diary-%E2%80%90-Charge-%E2%80%90-VI)**
 
 
